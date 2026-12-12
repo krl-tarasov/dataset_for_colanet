@@ -1,0 +1,5 @@
+node_type_id model_type model_template model_name
+102 point_neuron  knp:AltAILIF
+102 point_neuron  knp:AltAILIF
+100 point_neuron  knp:BasicBlifatNeuron
+100 point_neuron  knp:BasicBlifatNeuron
